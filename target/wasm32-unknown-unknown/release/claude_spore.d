@@ -1,0 +1,1 @@
+/Users/chaoshex/Projects/claude-spore/target/wasm32-unknown-unknown/release/claude_spore.wasm: /Users/chaoshex/Projects/claude-spore/src/lib.rs /Users/chaoshex/Projects/claude-spore/src/transpiler.rs /Users/chaoshex/Projects/claude-spore/src/zero_map.rs
